@@ -1,45 +1,30 @@
+2026.05.11 00:30,CNY,CPI y/y,MEDIUM
+2026.05.11 00:30,CNY,PPI y/y,MEDIUM
+2026.05.11 14:00,USD,Existing Home Sales,MEDIUM
 
-[
-  {
-    "title": "Federal Funds Rate",
-    "country": "USD",
-    "date": "2026-04-29T18:00:00+00:00",
-    "impact": "High"
-  },
-  {
-    "title": "FOMC Statement",
-    "country": "USD",
-    "date": "2026-04-29T18:00:00+00:00",
-    "impact": "High"
-  },
-  {
-    "title": "FOMC Press Conference",
-    "country": "USD",
-    "date": "2026-04-29T18:30:00+00:00",
-    "impact": "High"
-  },
-  {
-    "title": "CPI (YoY)",
-    "country": "AUD",
-    "date": "2026-04-29T01:30:00+00:00",
-    "impact": "High"
-  },
-  {
-    "title": "Crude Oil Inventories",
-    "country": "USD",
-    "date": "2026-05-06T14:30:00+00:00",
-    "impact": "Medium"
-  },
-  {
-    "title": "Fed Goolsbee Speech",
-    "country": "USD",
-    "date": "2026-05-06T23:50:00+00:00",
-    "impact": "Medium"
-  },
-  {
-    "title": "BoJ Monetary Policy Minutes",
-    "country": "JPY",
-    "date": "2026-05-06T23:50:00+00:00",
-    "impact": "Medium"
-  }
-]
+2026.05.12 00:50,JPY,Household Spending y/y,MEDIUM
+2026.05.12 01:30,AUD,Westpac Consumer Sentiment,MEDIUM
+2026.05.12 06:00,GBP,BRC Retail Sales Monitor,MEDIUM
+
+2026.05.12 12:30,USD,Core CPI m/m,HIGH
+2026.05.12 12:30,USD,CPI m/m,HIGH
+
+2026.05.13 12:30,USD,Core PPI m/m,HIGH
+2026.05.13 12:30,USD,PPI m/m,HIGH
+2026.05.13 15:00,USD,Fed Member Collins Speaks,MEDIUM
+2026.05.13 17:00,USD,Fed Member Kashkari Speaks,MEDIUM
+
+2026.05.14 06:00,GBP,GDP m/m,HIGH
+2026.05.14 06:00,GBP,Prelim GDP q/q,HIGH
+2026.05.14 12:30,USD,Core Retail Sales m/m,HIGH
+2026.05.14 12:30,USD,Retail Sales m/m,HIGH
+2026.05.14 12:30,USD,Unemployment Claims,HIGH
+2026.05.14 14:00,USD,Business Inventories,MEDIUM
+2026.05.14 14:30,USD,Natural Gas Storage,MEDIUM
+
+2026.05.15 00:50,JPY,PPI y/y,MEDIUM
+2026.05.15 12:30,USD,Empire State Manufacturing Index,HIGH
+2026.05.15 13:15,USD,Industrial Production m/m,HIGH
+2026.05.15 13:15,USD,Capacity Utilization Rate,HIGH
+2026.05.15 12:30,CAD,Housing Starts,MEDIUM
+2026.05.15 12:30,CAD,Manufacturing Sales,MEDIUM
